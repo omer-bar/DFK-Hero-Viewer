@@ -9,12 +9,19 @@ import overlay4 from "../../../assets/images/hero/head-appendage/head-appendage-
 import overlay5 from "../../../assets/images/hero/head-appendage/head-appendage-overlay5.svg";
 import overlay6 from "../../../assets/images/hero/head-appendage/head-appendage-overlay6.svg";
 import overlay7 from "../../../assets/images/hero/head-appendage/head-appendage-overlay7.svg";
+import overlay8 from "../../../assets/images/hero/head-appendage/head-appendage-overlay8.svg";
+import overlay9 from "../../../assets/images/hero/head-appendage/head-appendage-overlay9.svg";
+import overlay10 from "../../../assets/images/hero/head-appendage/head-appendage-overlay10.svg";
+import overlay11 from "../../../assets/images/hero/head-appendage/head-appendage-overlay11.svg";
 import overlay16 from "../../../assets/images/hero/head-appendage/head-appendage-overlay16.svg";
 import overlay17 from "../../../assets/images/hero/head-appendage/head-appendage-overlay17.svg";
 import overlay18 from "../../../assets/images/hero/head-appendage/head-appendage-overlay18.svg";
 import overlay19 from "../../../assets/images/hero/head-appendage/head-appendage-overlay19.svg";
+import overlay20 from "../../../assets/images/hero/head-appendage/head-appendage-overlay20.svg";
+import overlay21 from "../../../assets/images/hero/head-appendage/head-appendage-overlay21.svg";
 import overlay24 from "../../../assets/images/hero/head-appendage/head-appendage-overlay24.svg";
 import overlay25 from "../../../assets/images/hero/head-appendage/head-appendage-overlay25.svg";
+import overlay26 from "../../../assets/images/hero/head-appendage/head-appendage-overlay26.svg";
 import overlay28 from "../../../assets/images/hero/head-appendage/head-appendage-overlay28.svg";
 
 interface GetInfoProps {
@@ -87,6 +94,34 @@ const getInfo = (mainClass: any): GetInfoProps => {
         overlay: overlay7,
       };
     }
+    case 8: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay8,
+      };
+    }
+    case 9: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay9,
+      };
+    }
+    case 10: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay10,
+      };
+    }
+    case 11: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay11,
+      };
+    }
     case 16: {
       return {
         base: "",
@@ -118,6 +153,20 @@ const getInfo = (mainClass: any): GetInfoProps => {
         overlay: overlay19,
       };
     }
+    case 20: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay20,
+      };
+    }
+    case 21: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay21,
+      };
+    }
     case 24: {
       return {
         base: "",
@@ -132,6 +181,13 @@ const getInfo = (mainClass: any): GetInfoProps => {
         baseString:
           "M18 12h1M29 12h1M18 13h2M28 13h2M18 14h2M27 14h3M18 15h2M27 15h3M19 16h1M27 16h2M27 17h1",
         overlay: overlay25,
+      };
+    }
+    case 26: {
+      return {
+        base: "",
+        baseString: "",
+        overlay: overlay26,
       };
     }
     case 28: {
