@@ -48,6 +48,8 @@ interface HeroCardProps {
   isFlipped?: boolean;
   isAnimated?: boolean;
   flipToggle?: boolean;
+  sx?: React.CSSProperties;
+  preRender?: boolean;
 }
 
 /* exported component */
@@ -56,9 +58,15 @@ const HeroCard = ({
   isFlipped,
   isAnimated,
   flipToggle,
+  sx,
+  preRender,
 }: HeroCardProps) => {
   const [dataPageIndex, setDataPageIndex] = useState(0);
   const [Flipped, setFlipped] = useState(isFlipped);
+
+  if (preRender && !hero) {
+    return <CardContainer style={sx} />;
+  }
 
   // Stats shown for newly summoned heroes that don't have all data available.
   let dataPages = [
@@ -183,7 +191,7 @@ const HeroCard = ({
   return (
     <>
       {hero && (
-        <CardContainer key={hero.id}>
+        <CardContainer key={hero.id} style={sx}>
           <div
             onClick={() => {
               if (flipToggle) setFlipped(!Flipped);
