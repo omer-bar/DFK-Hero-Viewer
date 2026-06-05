@@ -9,12 +9,19 @@ import overlay4 from "../../../assets/images/hero/back-appendage/back-appendage-
 import overlay5 from "../../../assets/images/hero/back-appendage/back-appendage-overlay5.svg";
 import overlay6 from "../../../assets/images/hero/back-appendage/back-appendage-overlay6.svg";
 import overlay7 from "../../../assets/images/hero/back-appendage/back-appendage-overlay7.svg";
+import overlay8 from "../../../assets/images/hero/back-appendage/back-appendage-overlay8.svg";
+import overlay9 from "../../../assets/images/hero/back-appendage/back-appendage-overlay9.svg";
+import overlay10 from "../../../assets/images/hero/back-appendage/back-appendage-overlay10.svg";
+import overlay11 from "../../../assets/images/hero/back-appendage/back-appendage-overlay11.svg";
 import overlay16 from "../../../assets/images/hero/back-appendage/back-appendage-overlay16.svg";
 import overlay17 from "../../../assets/images/hero/back-appendage/back-appendage-overlay17.svg";
 import overlay18 from "../../../assets/images/hero/back-appendage/back-appendage-overlay18.svg";
 import overlay19 from "../../../assets/images/hero/back-appendage/back-appendage-overlay19.svg";
+import overlay20 from "../../../assets/images/hero/back-appendage/back-appendage-overlay20.svg";
+import overlay21 from "../../../assets/images/hero/back-appendage/back-appendage-overlay21.svg";
 import overlay24 from "../../../assets/images/hero/back-appendage/back-appendage-overlay24.svg";
 import overlay25 from "../../../assets/images/hero/back-appendage/back-appendage-overlay25.svg";
+import overlay26 from "../../../assets/images/hero/back-appendage/back-appendage-overlay26.svg";
 import overlay28 from "../../../assets/images/hero/back-appendage/back-appendage-overlay28.svg";
 
 interface GetInfoProps {
@@ -87,6 +94,38 @@ const getInfo = (mainClass: any): GetInfoProps => {
         overlay: overlay7,
       };
     }
+    case 8: {
+      return {
+        base: "",
+        baseString:
+          "M20 7h2M28 7h3M18 8h5M27 8h6M13 9h11M26 9h12M11 10h13M26 10h15M9 11h4M14 11h7M22 11h2M26 11h2M30 11h7M38 11h5M8 12h3M13 12h7M31 12h7M40 12h5M7 13h2M12 13h4M18 13h2M31 13h2M35 13h4M43 13h4M6 14h2M11 14h3M17 14h2M32 14h2M37 14h3M45 14h3M5 15h3M10 15h3M16 15h3M32 15h3M38 15h3M46 15h3M5 16h2M9 16h3M15 16h4M32 16h4M39 16h3M48 16h2M4 17h2M9 17h2M14 17h5M32 17h5M40 17h3M49 17h2M4 18h2M8 18h3M13 18h3M17 18h2M32 18h2M35 18h3M41 18h3M50 18h2M4 19h2M8 19h2M13 19h2M17 19h5M28 19h6M36 19h2M42 19h2M51 19h2M3 20h2M7 20h3M13 20h2M16 20h6M28 20h7M37 20h2M43 20h2M52 20h2M3 21h1M7 21h2M12 21h2M16 21h2M20 21h2M28 21h3M33 21h3M38 21h2M43 21h3M53 21h1M2 22h2M6 22h3M12 22h2M16 22h2M20 22h2M28 22h3M34 22h2M38 22h2M44 22h2M53 22h2M2 23h2M6 23h2M11 23h2M16 23h2M34 23h2M39 23h2M44 23h3M53 23h2M3 24h1M6 24h2M11 24h2M15 24h2M35 24h2M39 24h2M45 24h2M53 24h1M6 25h2M11 25h2M15 25h2M35 25h2M40 25h2M46 25h2M5 26h2M11 26h2M15 26h2M35 26h2M40 26h2M46 26h2M5 27h2M11 27h2M15 27h2M35 27h2M41 27h2M47 27h2M5 28h2M11 28h2M16 28h2M34 28h2M41 28h2M47 28h2M5 29h2M12 29h1M16 29h2M34 29h2M41 29h1M47 29h2M5 30h2M17 30h1M34 30h1M48 30h2M5 31h2M48 31h2M5 32h2M48 32h2M5 33h2M49 33h2M5 34h2M49 34h2M5 35h2M49 35h2M5 36h2M49 36h2M6 37h1M49 37h2M49 38h1",
+        overlay: overlay8,
+      };
+    }
+    case 9: {
+      return {
+        base: "",
+        baseString:
+          "M26 28h6M26 29h8M32 30h3M33 31h2M34 32h2M34 33h2M34 34h2M34 35h2M35 36h2M35 37h2M36 38h2M36 39h3M42 39h2M37 40h7M39 41h4",
+        overlay: overlay9,
+      };
+    }
+    case 10: {
+      return {
+        base: "",
+        baseString:
+          "M31 13h2M30 14h2M36 14h3M29 15h2M34 15h4M28 16h2M32 16h4M27 17h2M30 17h4M28 18h5M28 19h3M34 19h2M27 20h2M32 20h3M30 21h3M28 22h14M27 23h10M31 25h5M28 26h2M27 27h8M30 28h8M33 29h7",
+        overlay: overlay10,
+      };
+    }
+    case 11: {
+      return {
+        base: "",
+        baseString:
+          "M22 14h14M21 15h16M21 16h16M21 17h16M21 18h16M21 19h16M22 20h14M22 21h14M22 22h15M22 23h15M22 24h15M22 25h15M22 26h15M22 27h14M22 28h14M22 29h14M23 30h12",
+        overlay: overlay11,
+      };
+    }
     case 16: {
       return {
         base: "",
@@ -119,6 +158,22 @@ const getInfo = (mainClass: any): GetInfoProps => {
         overlay: overlay19,
       };
     }
+    case 20: {
+      return {
+        base: "",
+        baseString:
+          "M0 5h2M6 5h2M0 6h3M5 6h3M10 6h2M0 7h8M9 7h3M1 8h11M2 9h11M1 10h14M2 11h15M3 12h15M3 13h15M4 14h13M2 15h15M3 16h14M4 17h14M5 18h13M5 19h15M4 20h18M4 21h20M5 22h20M7 23h18M6 24h19M7 25h17M11 26h12M10 27h12M10 28h11M27 28h5M13 29h3M17 29h3M27 29h6M17 30h2M32 30h2M33 31h2M33 32h2M33 33h2M33 34h2M43 34h1M33 35h2M41 35h3M33 36h2M38 36h6M33 37h2M38 37h5M34 38h7M35 39h4",
+        overlay: overlay20,
+      };
+    }
+    case 21: {
+      return {
+        base: "",
+        baseString:
+          "M0 12h4M50 12h5M1 13h7M46 13h7M3 14h9M42 14h9M5 15h11M38 15h11M7 16h8M39 16h8M9 17h5M18 17h1M35 17h1M40 17h5M11 18h5M18 18h2M34 18h2M38 18h5M11 19h6M18 19h3M33 19h3M37 19h6M10 20h7M18 20h4M32 20h4M37 20h7M9 21h14M31 21h14M8 22h6M16 22h8M30 22h8M40 22h6M7 23h5M16 23h9M29 23h9M42 23h5M6 24h4M16 24h5M22 24h4M28 24h4M33 24h5M44 24h4M5 25h3M16 25h4M34 25h4M46 25h3M16 26h3M35 26h3M15 27h4M35 27h4M15 28h3M36 28h3M15 29h3M36 29h3M15 30h2M37 30h2M15 31h2M37 31h2M15 32h1M38 32h1M15 33h1M38 33h1",
+        overlay: overlay21,
+      };
+    }
     case 24: {
       return {
         base: "",
@@ -133,6 +188,14 @@ const getInfo = (mainClass: any): GetInfoProps => {
         baseString:
           "M19 3h3M17 4h7M16 5h9M15 6h11M14 7h13M14 8h13M13 9h15M13 10h15M13 11h15M14 12h13M14 13h13M15 14h11M16 15h9M17 16h7M19 17h3M34 17h4M33 18h6M9 19h4M32 19h8M8 20h6M31 20h10M7 21h8M31 21h10M6 22h10M31 22h10M5 23h12M31 23h10M5 24h12M32 24h8M5 25h12M33 25h6M5 26h12M34 26h4M6 27h10M7 28h8M28 28h3M8 29h6M26 29h7M9 30h4M25 30h9M24 31h11M23 32h13M12 33h4M23 33h13M11 34h6M22 34h15M10 35h8M22 35h15M9 36h10M22 36h15M9 37h10M23 37h13M9 38h10M23 38h13M9 39h10M24 39h11M10 40h8M25 40h9M11 41h6M26 41h7M12 42h4M28 42h3",
         overlay: overlay25,
+      };
+    }
+    case 26: {
+      return {
+        base: "",
+        baseString:
+          "M9 0h3M23 0h2M39 0h3M8 1h2M19 1h5M41 1h2M7 2h2M17 2h5M29 2h4M42 2h2M6 3h2M15 3h5M26 3h10M43 3h2M5 4h3M13 4h5M25 4h3M31 4h8M43 4h3M4 5h3M11 5h6M33 5h8M44 5h3M4 6h3M10 6h6M36 6h6M44 6h3M3 7h3M12 7h4M36 7h3M44 7h4M2 8h4M12 8h3M37 8h2M45 8h4M1 9h4M11 9h3M37 9h3M46 9h4M1 10h4M11 10h3M37 10h4M46 10h4M0 11h5M10 11h3M38 11h3M46 11h5M0 12h2M3 12h2M10 12h3M38 12h4M46 12h2M49 12h2M0 13h1M3 13h3M9 13h4M39 13h4M46 13h2M50 13h1M3 14h3M8 14h6M38 14h6M46 14h3M4 15h2M8 15h1M11 15h4M37 15h4M43 15h1M46 15h3M4 16h2M8 16h1M12 16h5M35 16h5M43 16h1M46 16h3M4 17h2M13 17h5M34 17h5M46 17h3M4 18h3M15 18h5M32 18h5M46 18h3M4 19h4M16 19h5M31 19h5M44 19h5M4 20h7M18 20h4M30 20h4M40 20h9M4 21h12M19 21h4M29 21h4M35 21h14M4 22h2M8 22h15M29 22h15M47 22h2M5 23h2M14 23h6M32 23h6M46 23h2M6 24h1M8 24h1M46 24h1M8 25h1M14 25h8M29 25h6M43 25h1M7 26h12M31 26h8M43 26h1M6 27h11M35 27h7M43 27h2M6 28h5M21 28h2M29 28h3M38 28h8M5 29h3M18 29h4M30 29h5M41 29h5M4 30h3M15 30h6M32 30h5M38 30h1M44 30h3M3 31h4M14 31h4M34 31h6M45 31h3M2 32h4M13 32h4M36 32h5M45 32h4M2 33h2M12 33h4M38 33h3M46 33h4M2 34h3M9 34h1M11 34h3M40 34h2M44 34h1M48 34h2M3 35h3M9 35h1M11 35h3M40 35h5M48 35h2M3 36h3M9 36h4M41 36h4M47 36h2M4 37h3M10 37h3M42 37h2M46 37h3M5 38h4M11 38h2M41 38h3M45 38h3M6 39h2M11 39h3M40 39h3M44 39h3M6 40h2M11 40h3M40 40h3M44 40h2M6 41h1M12 41h3M39 41h3M44 41h2M6 42h1M13 42h3M38 42h3M45 42h1M14 43h2M38 43h2M45 43h1M15 44h1M38 44h1",
+        overlay: overlay26,
       };
     }
     case 28: {
